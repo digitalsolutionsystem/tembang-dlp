@@ -1,0 +1,17 @@
+{
+  "download_dir": "~/Music/YTMusic",
+  "cache_dir": "~/.cache/ytmusic",
+  "data_dir": "~/.local/share/ytmusic",
+  "mpv_socket": "/tmp/ytmusic-mpv.sock",
+  "default_quality": "320",
+  "volume": 70,
+  "max_search_results": 10,
+  "auto_lyrics": true,
+  "sponsorblock": true,
+  "theme": "tokyo-night",
+  "visualizer": false,
+  "cache_max_size_mb": 512,
+  "eq_auto_apply": true,
+  "eq_default_preset": "flat",
+  "mpv_extra_args": ["--ytdl-format=bestaudio/best"]
+}

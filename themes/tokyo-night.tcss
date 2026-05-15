@@ -1,0 +1,13 @@
+$primary:          #7aa2f7;
+$primary-darken-1: #3d59a1;
+$primary-darken-2: #1a1b26;
+$secondary:        #bb9af7;
+$accent:           #7dcfff;
+$background:       #1a1b26;
+$surface:          #16161e;
+$panel:            #1f2335;
+$text:             #c0caf5;
+$text-muted:       #565f89;
+$success:          #9ece6a;
+$warning:          #e0af68;
+$error:            #f7768e;

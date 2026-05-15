@@ -1,0 +1,30 @@
+# ── Core dependencies ─────────────────────────────────────────────────
+yt-dlp>=2024.1.0
+mutagen>=1.47.0
+syncedlyrics>=0.4.4
+pillow>=10.0.0
+
+# ── Backend (FastAPI server) ───────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.7.0
+python-multipart>=0.0.9
+websockets>=12.0
+
+# ── Native window (pywebview) ──────────────────────────────────────────
+pywebview>=5.0.6
+# Pilih salah satu backend GUI sesuai sistem:
+# GTK (default Linux):
+PyGObject>=3.44.0; sys_platform == "linux"
+# Qt fallback:
+# PyQt6>=6.6.0
+
+# ── System tray (opsional, bisa di-skip) ──────────────────────────────
+pystray>=0.19.5
+
+# ── Audio backend ─────────────────────────────────────────────────────
+# python-mpv diinstall manual karena butuh libmpv di sistem
+# pip install python-mpv  (setelah pacman -S mpv)
+
+# ── Build tools ───────────────────────────────────────────────────────
+pyinstaller>=6.6.0

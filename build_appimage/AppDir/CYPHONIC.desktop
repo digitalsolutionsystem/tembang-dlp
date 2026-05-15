@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Cyphonic
+GenericName=Music Player
+Comment=YouTube Music Terminal Player
+Exec=cyphonic %u
+Icon=cyphonic
+Categories=AudioVideo;Audio;Player;
+Keywords=music;youtube;player;
+MimeType=audio/mpeg;audio/flac;audio/ogg;audio/x-m4a;
+StartupWMClass=cyphonic

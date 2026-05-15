@@ -1,0 +1,19 @@
+#!/bin/bash
+set -e
+
+# Lokasi AppImage saat runtime
+SELF="$(readlink -f "$0")"
+HERE="$(dirname "$SELF")"
+
+# Set library paths
+export LD_LIBRARY_PATH="$HERE/usr/lib:${LD_LIBRARY_PATH:-}"
+export PATH="$HERE/usr/bin:${PATH:-}"
+
+# Set GI_TYPELIB_PATH untuk GTK/GObject (pywebview)
+export GI_TYPELIB_PATH="/usr/lib/girepository-1.0:${GI_TYPELIB_PATH:-}"
+
+# XDG dirs
+export XDG_DATA_DIRS="$HERE/usr/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+
+# Jalankan aplikasi
+exec "$HERE/usr/bin/cyphonic" "$@"
